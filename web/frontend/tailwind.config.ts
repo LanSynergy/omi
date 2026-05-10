@@ -1,7 +1,6 @@
 import type { Config } from 'tailwindcss';
 
 const config: Config = {
-  darkMode: ['class'],
   content: [
     './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
     './src/components/**/*.{js,ts,jsx,tsx,mdx}',
@@ -17,7 +16,7 @@ const config: Config = {
     },
     extend: {
       colors: {
-        'bg-color': '#181818',
+        'bg-color': '#ffffff',
       },
       spacing: {
         'header-height': 'clamp(3.5rem, 8vh, 5rem)',
@@ -30,9 +29,9 @@ const config: Config = {
           'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
       },
       borderRadius: {
-        lg: 'var(--radius)',
-        md: 'calc(var(--radius) - 2px)',
-        sm: 'calc(var(--radius) - 4px)',
+        lg: '8px',
+        md: '6px',
+        sm: '4px',
       },
       keyframes: {
         slideRightAndFade: {

@@ -1,11 +1,11 @@
 import SwiftUI
 
 enum OmiChrome {
-    static let windowRadius: CGFloat = 26
-    static let cardRadius: CGFloat = 24
-    static let sectionRadius: CGFloat = 20
-    static let controlRadius: CGFloat = 16
-    static let chipRadius: CGFloat = 14
+    static let windowRadius: CGFloat = 12
+    static let cardRadius: CGFloat = 8
+    static let sectionRadius: CGFloat = 6
+    static let controlRadius: CGFloat = 4
+    static let chipRadius: CGFloat = 4
 }
 
 private struct OmiPanelModifier: ViewModifier {
@@ -28,6 +28,7 @@ private struct OmiPanelModifier: ViewModifier {
                         .stroke(stroke, lineWidth: 1)
                 }
             }
+            // Reduced shadow for a flatter, modern look
             .shadow(color: .black.opacity(shadowOpacity), radius: shadowRadius, x: 0, y: shadowY)
     }
 }
@@ -36,10 +37,10 @@ extension View {
     func omiPanel(
         fill: Color = OmiColors.backgroundSecondary,
         radius: CGFloat = OmiChrome.cardRadius,
-        stroke: Color? = OmiColors.border.opacity(0.28),
-        shadowOpacity: Double = 0.14,
-        shadowRadius: CGFloat = 18,
-        shadowY: CGFloat = 10
+        stroke: Color? = OmiColors.border,
+        shadowOpacity: Double = 0.02,
+        shadowRadius: CGFloat = 2,
+        shadowY: CGFloat = 1
     ) -> some View {
         modifier(
             OmiPanelModifier(
@@ -63,9 +64,9 @@ extension View {
                 fill: fill,
                 radius: radius,
                 stroke: stroke,
-                shadowOpacity: 0.08,
-                shadowRadius: 8,
-                shadowY: 4
+                shadowOpacity: 0.0,
+                shadowRadius: 0,
+                shadowY: 0
             )
         )
     }

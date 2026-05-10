@@ -1,30 +1,29 @@
 import SwiftUI
 
-/// Shared dark palette for the native macOS app.
-/// Keep this aligned with the stronger parts of the older Flutter desktop styling:
-/// neutral dark surfaces, restrained borders, and a purple accent without neon overload.
+/// Shared light, monochrome palette for the native macOS app.
+/// Updates the previous dark theme to a flat, minimal aesthetic with blacks, whites, and grays.
 enum OmiColors {
   // MARK: - Background Colors
-  static let backgroundPrimary = Color(hex: 0x0F0F0F)
-  static let backgroundSecondary = Color(hex: 0x1A1A1A)
-  static let backgroundTertiary = Color(hex: 0x252525)
-  static let backgroundQuaternary = Color(hex: 0x35343B)
-  static let backgroundRaised = Color(hex: 0x1F1F25)
+  static let backgroundPrimary = Color(hex: 0xFFFFFF)
+  static let backgroundSecondary = Color(hex: 0xF5F5F5)
+  static let backgroundTertiary = Color(hex: 0xEBEBEB)
+  static let backgroundQuaternary = Color(hex: 0xE0E0E0)
+  static let backgroundRaised = Color(hex: 0xFFFFFF)
 
   // MARK: - Border Colors
-  static let border = Color(hex: 0x3A3940)
+  static let border = Color(hex: 0xE5E5E5)
 
   // MARK: - Accent System
-  static let purplePrimary = Color(hex: 0x8B5CF6)
-  static let purpleSecondary = Color(hex: 0xA855F7)
-  static let purpleAccent = Color(hex: 0x7C3AED)
-  static let purpleLight = Color(hex: 0xD946EF)
+  static let purplePrimary = Color(hex: 0x000000)
+  static let purpleSecondary = Color(hex: 0x262626)
+  static let purpleAccent = Color(hex: 0x000000)
+  static let purpleLight = Color(hex: 0x404040)
 
   // MARK: - Text Colors
-  static let textPrimary = Color(hex: 0xFFFFFF)
-  static let textSecondary = Color(hex: 0xE5E5E5)
-  static let textTertiary = Color(hex: 0xB0B0B0)
-  static let textQuaternary = Color(hex: 0x888888)
+  static let textPrimary = Color(hex: 0x000000)
+  static let textSecondary = Color(hex: 0x404040)
+  static let textTertiary = Color(hex: 0x737373)
+  static let textQuaternary = Color(hex: 0xA3A3A3)
 
   // MARK: - Status Colors
   static let success = Color(hex: 0x10B981)  // Green
@@ -40,26 +39,27 @@ enum OmiColors {
 
   // MARK: - Speaker Colors (for transcript bubbles)
   static let speakerColors: [Color] = [
-    Color(hex: 0x2D3748),  // Dark blue-gray
-    Color(hex: 0x1E3A5F),  // Navy
-    Color(hex: 0x2D4A3E),  // Dark teal
-    Color(hex: 0x4A3728),  // Dark brown
-    Color(hex: 0x3D2E4A),  // Dark purple
-    Color(hex: 0x4A3A2D),  // Dark amber
+    Color(hex: 0xE2E8F0),  // Light blue-gray
+    Color(hex: 0xCBD5E1),  // Slate
+    Color(hex: 0xCFFAFE),  // Cyan
+    Color(hex: 0xFEF3C7),  // Amber
+    Color(hex: 0xF3E8FF),  // Purple
+    Color(hex: 0xFFEDD5),  // Orange
   ]
 
-  /// User bubble color: richer than the page chrome, softer than a flat primary fill.
-  static let userBubble = Color(hex: 0x43389F)
+  /// User bubble color: flat light gray for the user bubble in chat/transcripts.
+  static let userBubble = Color(hex: 0xE5E5E5)
 
   // MARK: - Gradients
+  // Replacing gradients with solid flat representations (retaining the LinearGradient type for compatibility)
   static let purpleGradient = LinearGradient(
-    colors: [purplePrimary, purpleAccent],
+    colors: [purplePrimary, purplePrimary],
     startPoint: .topLeading,
     endPoint: .bottomTrailing
   )
 
   static let purpleLightGradient = LinearGradient(
-    colors: [purpleSecondary, purpleLight],
+    colors: [purpleSecondary, purpleSecondary],
     startPoint: .topLeading,
     endPoint: .bottomTrailing
   )

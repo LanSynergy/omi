@@ -634,21 +634,11 @@ struct DesktopHomeView: View {
       ZStack {
         // Content container background
         RoundedRectangle(cornerRadius: OmiChrome.windowRadius, style: .continuous)
-          .fill(
-            LinearGradient(
-              colors: [
-                OmiColors.backgroundSecondary.opacity(0.96),
-                OmiColors.backgroundPrimary.opacity(0.96),
-              ],
-              startPoint: .topLeading,
-              endPoint: .bottomTrailing
-            )
-          )
+          .fill(OmiColors.backgroundPrimary)
           .overlay(
             RoundedRectangle(cornerRadius: OmiChrome.windowRadius, style: .continuous)
-              .stroke(OmiColors.border.opacity(0.22), lineWidth: 1)
+              .stroke(OmiColors.border, lineWidth: 1)
           )
-          .shadow(color: .black.opacity(0.22), radius: 26, x: 0, y: 14)
 
         // Page content - switch recreates views on tab change
         // Extracted into a separate struct so that pages like TasksPage
