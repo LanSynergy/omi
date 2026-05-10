@@ -5,6 +5,8 @@ import 'package:omi/env/env.dart';
 /// Must live in a separate test file because Env._instance is late final.
 class _StagingEnvFields implements EnvFields {
   @override
+  String? get posthogApiKey => null;
+  @override
   String? get stagingApiUrl => 'https://staging.omiapi.com/';
 
   @override

@@ -52,38 +52,24 @@ class OmiButton extends AdaptiveWidget {
           ),
         );
       case OmiButtonType.primary:
-        final primaryColor = color ?? ResponsiveHelper.purplePrimary;
-        final primaryAccent = color ?? ResponsiveHelper.purpleAccent;
-
         return Material(
           color: Colors.transparent,
           child: InkWell(
             onTap: enabled ? onPressed : null,
-            borderRadius: BorderRadius.circular(12),
+            borderRadius: BorderRadius.circular(8),
             child: Container(
               padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
               decoration: BoxDecoration(
-                gradient: enabled
-                    ? LinearGradient(
-                        colors: [primaryColor, primaryAccent],
-                        begin: Alignment.topLeft,
-                        end: Alignment.bottomRight,
-                      )
-                    : LinearGradient(
-                        colors: [ResponsiveHelper.backgroundTertiary, ResponsiveHelper.backgroundTertiary],
-                      ),
-                borderRadius: BorderRadius.circular(12),
-                boxShadow: enabled
-                    ? [BoxShadow(color: primaryColor.withOpacity(0.3), blurRadius: 8, offset: const Offset(0, 4))]
-                    : null,
+                color: enabled ? Colors.white : ResponsiveHelper.backgroundTertiary,
+                borderRadius: BorderRadius.circular(8),
               ),
               child: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  if (icon != null) ...[Icon(icon, size: 18, color: Colors.white), const SizedBox(width: 6)],
+                  if (icon != null) ...[Icon(icon, size: 18, color: Colors.black), const SizedBox(width: 6)],
                   Text(
                     label,
-                    style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w600),
+                    style: const TextStyle(color: Colors.black, fontSize: 14, fontWeight: FontWeight.w600),
                   ),
                 ],
               ),

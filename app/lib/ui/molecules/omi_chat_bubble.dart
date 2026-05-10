@@ -24,10 +24,9 @@ class OmiChatBubble extends AdaptiveWidget {
       decoration: BoxDecoration(
         color: isIncoming
             ? const Color.fromARGB(255, 255, 255, 255).withOpacity(0.05)
-            : ResponsiveHelper.purplePrimary.withOpacity(0.15),
-        borderRadius: BorderRadius.circular(16),
+            : const Color(0xFFFFFFFF).withOpacity(0.1),
+        borderRadius: BorderRadius.circular(8),
         border: Border.all(color: ResponsiveHelper.backgroundTertiary.withOpacity(0.3), width: 1),
-        boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.05), blurRadius: 8, offset: const Offset(0, 2))],
       ),
       padding: padding,
       child: child,

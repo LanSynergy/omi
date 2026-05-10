@@ -23,12 +23,8 @@ class BottomNavBar extends StatelessWidget {
             height: 100,
             padding: const EdgeInsets.fromLTRB(20, 20, 20, 0),
             decoration: const BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topCenter,
-                end: Alignment.bottomCenter,
-                stops: [0.0, 0.30, 1.0],
-                colors: [Colors.transparent, Color.fromARGB(255, 15, 15, 15), Color.fromARGB(255, 15, 15, 15)],
-              ),
+              color: Color(0xFF141414),
+              border: Border(top: BorderSide(color: Color(0xFF2C2C2C))),
             ),
             child: Row(
               children: [
