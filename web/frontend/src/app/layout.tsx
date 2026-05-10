@@ -39,7 +39,7 @@ export default function RootLayout({
           className="elfsight-app-4df8bf4f-92a3-44bb-8bae-fcdac7faa58a"
           data-elfsight-app-lazy
         ></div>
-        <main className="flex min-h-screen flex-col">
+        <main className="flex min-h-screen flex-col bg-white text-black">
           <div className="w-full flex-grow">{children}</div>
         </main>
         <ConditionalFooter />
