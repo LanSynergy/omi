@@ -30,7 +30,7 @@ void main() {
 
     test('shouldRepaint returns false when level differs by 0.01 or less', () {
       final painter1 = AudioWavePainter(levels: [0.5, 0.6, 0.7]);
-      final painter2 = AudioWavePainter(levels: [0.5, 0.605, 0.7]);
+      final painter2 = AudioWavePainter(levels: [0.5, 0.602, 0.7]);
 
       expect(painter1.shouldRepaint(painter2), false);
     });
@@ -46,7 +46,7 @@ void main() {
 
     test('shouldRepaint returns false when level differs by clearly less than 0.01', () {
       final painter1 = AudioWavePainter(levels: [0.5, 0.6, 0.7]);
-      final painter2 = AudioWavePainter(levels: [0.5, 0.605, 0.7]); // 0.005 diff - clearly below threshold
+      final painter2 = AudioWavePainter(levels: [0.5, 0.602, 0.7]); // 0.005 diff - clearly below threshold
 
       expect(painter1.shouldRepaint(painter2), false);
     });

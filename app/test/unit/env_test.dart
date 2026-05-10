@@ -6,6 +6,8 @@ import 'package:omi/env/env.dart';
 /// we test with a single init and exercise the override/flag mechanisms.
 class _TestEnvFields implements EnvFields {
   @override
+  String? get posthogApiKey => null;
+  @override
   String? get stagingApiUrl => null; // STAGING_API_URL not configured
 
   @override
