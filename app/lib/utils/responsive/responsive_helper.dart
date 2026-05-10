@@ -27,22 +27,22 @@ class ResponsiveHelper {
   }
 
   // Premium color system inspired by sophisticated dark interfaces
-  static const Color backgroundPrimary = Color(0xFF0F0F0F); // Deep black
-  static const Color backgroundSecondary = Color(0xFF1A1A1A); // Elevated surface
-  static const Color backgroundTertiary = Color(0xFF252525); // Cards and components
-  static const Color backgroundQuaternary = Color(0xFF2A2A2A); // Hover states
+  static const Color backgroundPrimary = Color(0xFFFAFAFA); // Deep black
+  static const Color backgroundSecondary = Color(0xFFF0F0F0); // Elevated surface
+  static const Color backgroundTertiary = Color(0xFFE0E0E0); // Cards and components
+  static const Color backgroundQuaternary = Color(0xFFD0D0D0); // Hover states
 
   // Premium purple gradient system
-  static const Color purplePrimary = Color(0xFF8B5CF6); // Main purple
-  static const Color purpleSecondary = Color(0xFFA855F7); // Lighter purple
-  static const Color purpleAccent = Color(0xFF7C3AED); // Darker purple
-  static const Color purpleLight = Color(0xFFD946EF); // Pink-purple
+  static const Color purplePrimary = Color(0xFF000000); // Main purple
+  static const Color purpleSecondary = Color(0xFF333333); // Lighter purple
+  static const Color purpleAccent = Color(0xFF111111); // Darker purple
+  static const Color purpleLight = Color(0xFF444444); // Pink-purple
 
   // Sophisticated text colors
-  static const Color textPrimary = Color(0xFFFFFFFF); // Pure white for headers
-  static const Color textSecondary = Color(0xFFE5E5E5); // Light gray for body
-  static const Color textTertiary = Color(0xFFB0B0B0); // Medium gray for meta
-  static const Color textQuaternary = Color(0xFF888888); // Dark gray for disabled
+  static const Color textPrimary = Color(0xFF000000); // Pure white for headers
+  static const Color textSecondary = Color(0xFF333333); // Light gray for body
+  static const Color textTertiary = Color(0xFF666666); // Medium gray for meta
+  static const Color textQuaternary = Color(0xFF999999); // Dark gray for disabled
 
   // Accent colors
   static const Color successColor = Color(0xFF10B981); // Green

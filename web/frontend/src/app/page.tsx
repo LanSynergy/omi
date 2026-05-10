@@ -5,10 +5,10 @@ import { redirect } from 'next/navigation';
 export default function Home() {
   redirect('/apps');
   return (
-    <div className="flex min-h-screen flex-col items-center justify-between p-[3rem] text-xl text-white md:p-[6rem] md:text-lg">
+    <div className="flex min-h-screen flex-col items-center justify-between p-[3rem] text-xl text-black md:p-[6rem] md:text-lg">
       <div className="mt-[2.5rem]">
         <Image
-          src={'/omi-white.webp'}
+          src={'/omi-black.webp'}
           alt="Based Hardware Logo"
           width={100}
           height={64}

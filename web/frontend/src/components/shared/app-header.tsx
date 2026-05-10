@@ -63,7 +63,7 @@ export const ZapIcon = () => (
 );
 
 export const LoadingSpinner = () => (
-  <svg className="h-5 w-5 animate-spin text-white" viewBox="0 0 24 24">
+  <svg className="h-5 w-5 animate-spin text-black" viewBox="0 0 24 24">
     <circle
       className="opacity-25"
       cx="12"
@@ -105,7 +105,7 @@ export default function AppHeader({
   showShareButton = false,
   mobileMenuId = 'mobile-menu',
   customLogo = {
-    src: '/omi-white.webp',
+    src: '/omi-black.webp',
     alt: 'Based Hardware Logo',
   },
   className = '',
@@ -178,19 +178,19 @@ export default function AppHeader({
       className: `px-4 py-2 rounded-[0.5rem] font-semibold text-sm transition-all duration-200 flex items-center justify-center ${
         isProcessingAuth
           ? 'bg-gray-700 text-gray-400 cursor-not-allowed'
-          : 'bg-gradient-to-r from-blue-600 to-purple-600 text-white hover:from-blue-700 hover:to-purple-700 shadow-md hover:shadow-lg transform hover:-translate-y-px'
+          : 'bg-gradient-to-r from-blue-600 to-purple-600 text-black hover:from-blue-700 hover:to-purple-700 shadow-md hover:shadow-lg transform hover:-translate-y-px'
       }`,
     },
     {
       href: 'https://www.omi.me/products/omi-dev-kit-2',
       label: 'Order Now',
-      className: 'text-white hover:text-gray-300',
+      className: 'text-black hover:text-gray-600',
     },
     {
       href: 'https://omi.me/cart',
       label: 'Cart',
       icon: <CartIcon />,
-      className: 'flex items-center space-x-2 text-white hover:text-gray-300',
+      className: 'flex items-center space-x-2 text-black hover:text-gray-600',
     },
   ];
 
@@ -204,12 +204,12 @@ export default function AppHeader({
   return !dreamforcePage ? (
     <>
       <header
-        className={`fixed top-0 z-50 flex w-full items-center justify-between bg-[#0B0F17] p-4 px-4 text-white transition-all duration-500 md:px-12 ${
+        className={`fixed top-0 z-50 flex w-full items-center justify-between bg-[#FAFAFA] p-4 px-4 text-black transition-all duration-500 md:px-12 ${
           scrollPosition > 100 ? 'backdrop-blur-md md:!bg-black/40' : ''
         } ${className}`}
       >
         <h1 className="flex items-center gap-2 text-xl">
-          <Link href="/" className="text-2xl font-bold text-white">
+          <Link href="/" className="text-2xl font-bold text-black">
             <Image
               src={customLogo.src}
               alt={customLogo.alt}
@@ -236,7 +236,7 @@ export default function AppHeader({
                 }
               }}
               disabled={item.id === 'create-app-button' && isProcessingAuth}
-              className={item.className || 'text-white hover:text-gray-300'}
+              className={item.className || 'text-black hover:text-gray-600'}
             >
               {item.id === 'create-app-button' && isProcessingAuth ? (
                 <LoadingSpinner />
@@ -253,7 +253,7 @@ export default function AppHeader({
         <div className="md:hidden">
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="text-white focus:outline-none"
+            className="text-black focus:outline-none"
             aria-controls={mobileMenuId}
             aria-expanded={isMobileMenuOpen}
           >
@@ -292,7 +292,7 @@ export default function AppHeader({
 
       <div
         id={mobileMenuId}
-        className={`fixed inset-x-0 top-16 z-40 transform bg-[#0A0E17] p-4 transition-transform duration-300 ease-in-out md:hidden ${
+        className={`fixed inset-x-0 top-16 z-40 transform bg-white p-4 transition-transform duration-300 ease-in-out md:hidden ${
           isMobileMenuOpen ? 'translate-y-0' : '-translate-y-full'
         }`}
       >

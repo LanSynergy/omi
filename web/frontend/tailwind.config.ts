@@ -17,7 +17,7 @@ const config: Config = {
     },
     extend: {
       colors: {
-        'bg-color': '#181818',
+        'bg-color': '#FAFAFA',
       },
       spacing: {
         'header-height': 'clamp(3.5rem, 8vh, 5rem)',

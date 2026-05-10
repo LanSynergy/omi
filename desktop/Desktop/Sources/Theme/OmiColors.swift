@@ -1,30 +1,30 @@
 import SwiftUI
 
-/// Shared dark palette for the native macOS app.
+/// Shared light palette for the native macOS app.
 /// Keep this aligned with the stronger parts of the older Flutter desktop styling:
-/// neutral dark surfaces, restrained borders, and a purple accent without neon overload.
+/// neutral light surfaces, restrained borders, and a monochrome accent system.
 enum OmiColors {
   // MARK: - Background Colors
-  static let backgroundPrimary = Color(hex: 0x0F0F0F)
-  static let backgroundSecondary = Color(hex: 0x1A1A1A)
-  static let backgroundTertiary = Color(hex: 0x252525)
-  static let backgroundQuaternary = Color(hex: 0x35343B)
-  static let backgroundRaised = Color(hex: 0x1F1F25)
+  static let backgroundPrimary = Color(hex: 0xFAFAFA)
+  static let backgroundSecondary = Color(hex: 0xF0F0F0)
+  static let backgroundTertiary = Color(hex: 0xE0E0E0)
+  static let backgroundQuaternary = Color(hex: 0xD0D0D0)
+  static let backgroundRaised = Color(hex: 0xE8E8E8)
 
   // MARK: - Border Colors
-  static let border = Color(hex: 0x3A3940)
+  static let border = Color(hex: 0xCCCCCC)
 
   // MARK: - Accent System
-  static let purplePrimary = Color(hex: 0x8B5CF6)
-  static let purpleSecondary = Color(hex: 0xA855F7)
-  static let purpleAccent = Color(hex: 0x7C3AED)
-  static let purpleLight = Color(hex: 0xD946EF)
+  static let purplePrimary = Color(hex: 0x000000)
+  static let purpleSecondary = Color(hex: 0x333333)
+  static let purpleAccent = Color(hex: 0x111111)
+  static let purpleLight = Color(hex: 0x444444)
 
   // MARK: - Text Colors
-  static let textPrimary = Color(hex: 0xFFFFFF)
-  static let textSecondary = Color(hex: 0xE5E5E5)
-  static let textTertiary = Color(hex: 0xB0B0B0)
-  static let textQuaternary = Color(hex: 0x888888)
+  static let textPrimary = Color(hex: 0x000000)
+  static let textSecondary = Color(hex: 0x333333)
+  static let textTertiary = Color(hex: 0x666666)
+  static let textQuaternary = Color(hex: 0x999999)
 
   // MARK: - Status Colors
   static let success = Color(hex: 0x10B981)  // Green
@@ -49,7 +49,7 @@ enum OmiColors {
   ]
 
   /// User bubble color: richer than the page chrome, softer than a flat primary fill.
-  static let userBubble = Color(hex: 0x43389F)
+  static let userBubble = Color(hex: 0xE0E0E0)
 
   // MARK: - Gradients
   static let purpleGradient = LinearGradient(

@@ -32,7 +32,7 @@ export default function RootLayout({
       <head>
         <script src="https://elfsightcdn.com/platform.js" async></script>
       </head>
-      <body className={inter.className}>
+      <body className={`${inter.className} bg-bg-color text-black`}>
         <AppHeader />
         {/* Elfsight Announcement Bar */}
         <div
